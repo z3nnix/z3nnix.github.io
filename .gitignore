@@ -1,0 +1,12 @@
+node_modules/
+.nuxt/
+.output/
+.data/
+.nitro/
+.nuxt-content/
+public/_nuxt/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+*.log
