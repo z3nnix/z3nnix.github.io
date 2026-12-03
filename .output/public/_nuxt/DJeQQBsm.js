@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{m as e,p as t,t as n,w as r}from"#entry";var i={};function a(n,i){return r(),e(`div`,null,[...i[0]||=[t(`nav`,{class:`site-nav`},[t(`h1`,null,[t(`a`,{href:`/`},`Zennix`)])],-1),t(`main`,null,[t(`p`,null,`Nothing here. The page you asked for doesn't exist.`),t(`p`,null,[t(`a`,{href:`/`},`Back to the index.`)])],-1)]])}var o=n(i,[[`render`,a]]);export{o as default};
